@@ -1,0 +1,48 @@
+body{
+    background: url("i.gif");
+    padding: 20px 20%;
+}
+form a,
+form label,
+form input,
+form button {
+    display: block;
+}
+
+form {
+    background: #FFFFFF42;
+    backdrop-filter: blur(05px);
+    color: white;
+border-radius: 20px;
+padding: 100px 200px;
+}
+
+h1 {
+    text-align: center;
+}
+
+input {
+    text-align: center;
+}
+
+a {
+    text-align: center;
+}
+label {
+    text-align: center;
+}
+
+input {
+    width: 100%;
+}
+
+.forgot {
+    text-align: right;
+}
+
+button {
+    margin: 0 auto;
+    background: purple;
+    padding: 20px;
+    border-radius: 5px;
+}
